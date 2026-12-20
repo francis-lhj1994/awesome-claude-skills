@@ -164,6 +164,7 @@ Skills are not MCP servers and not tools. MCP defines how an agent connects to e
 - [Brand Guidelines](./brand-guidelines/) - Applies Anthropic's official brand colors and typography to artifacts for consistent visual identity and professional design standards.
 - [Competitive Ads Extractor](./competitive-ads-extractor/) - Extracts and analyzes competitors' ads from ad libraries to understand messaging and creative approaches that resonate.
 - [Domain Name Brainstormer](./domain-name-brainstormer/) - Generates creative domain name ideas and checks availability across multiple TLDs including .com, .io, .dev, and .ai extensions.
+- [EU E-Invoice & SEPA Compliance](https://github.com/francis-lhj1994/eu-einvoice-skill) - Validate, auto-fix, and convert European EN 16931 electronic invoices (XRechnung 3.0, Factur-X PDF/A-3b, Peppol BIS 3.0, KSeF, FatturaPA, Facturae), 381 credit notes, EU VAT returns, GoBD archives, DATEV/FEC exports, SEPA pain.001/pain.008 batches, camt.053 bank reconciliation, and 2011/7/EU dunning notices via a keyless zero-retention Remote MCP. *By [@francis-lhj1994](https://github.com/francis-lhj1994)*
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
 
